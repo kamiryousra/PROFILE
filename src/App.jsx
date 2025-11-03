@@ -1,10 +1,16 @@
-import React from "react";
+// src/App.jsx
+import React, { Component } from "react";
 import Profile from "./Profile";
 
-export default function () {
-  return (
-    <div>
-      <Profile />
-    </div>
-  );
+class App extends Component {
+  render() {
+    return (
+      <div>
+        <Profile />
+      </div>
+    );
+  }
 }
+
+export default App;
+
